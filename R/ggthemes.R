@@ -51,7 +51,7 @@
 #'     subtitle = "with theme_gouv()"
 #'   ) +
 #'   theme_gouv() +
-#'   scale_color_gouv_discrete()
+#'   scale_color_gouv_discrete(palette = "pal_gouv_qual2")
 #' }
 #'
 theme_gouv <- function(base_family = "Marianne", base_size = 12,
@@ -83,10 +83,10 @@ theme_gouv <- function(base_family = "Marianne", base_size = 12,
   ret <- ret + theme(legend.key = element_blank())
 
   if (inherits(grid, "character") | grid == TRUE) {
-    ret <- ret + theme(panel.grid = element_line(color = grid_col, size = 0.2, linetype = "dotted"))
-    ret <- ret + theme(panel.grid.major = element_line(color = grid_col, size = 0.2, linetype = "dotted"))
-    ret <- ret + theme(panel.grid.minor = element_line(color = grid_col, size = 0.15, linetype = "dotted"))
-    ret <- ret + theme(panel.background = element_rect(fill = panel_background_color, color = panel_border_color, size = 0.15))
+    ret <- ret + theme(panel.grid = element_line(color = grid_col, linewidth = 0.2, linetype = "dotted"))
+    ret <- ret + theme(panel.grid.major = element_line(color = grid_col, linewidth = 0.2, linetype = "dotted"))
+    ret <- ret + theme(panel.grid.minor = element_line(color = grid_col, linewidth = 0.15, linetype = "dotted"))
+    ret <- ret + theme(panel.background = element_rect(fill = panel_background_color, color = panel_border_color, linewidth = 0.15))
 
     if (inherits(grid, "character")) {
       if (regexpr("X", grid)[1] < 0) ret <- ret + theme(panel.grid.major.x = element_blank())
@@ -99,22 +99,22 @@ theme_gouv <- function(base_family = "Marianne", base_size = 12,
   }
 
   if (inherits(axis, "character") | axis == TRUE) {
-    ret <- ret + theme(axis.line = element_line(color = "#2b2b2b", size = 0.15))
+    ret <- ret + theme(axis.line = element_line(color = "#2b2b2b", linewidth = 0.15))
     if (inherits(axis, "character")) {
       axis <- tolower(axis)
       if (regexpr("x", axis)[1] < 0) {
         ret <- ret + theme(axis.line.x = element_blank())
       } else {
-        ret <- ret + theme(axis.line.x = element_line(color = axis_col, size = 0.15))
+        ret <- ret + theme(axis.line.x = element_line(color = axis_col, linewidth = 0.15))
       }
       if (regexpr("y", axis)[1] < 0) {
         ret <- ret + theme(axis.line.y = element_blank())
       } else {
-        ret <- ret + theme(axis.line.y = element_line(color = axis_col, size = 0.15))
+        ret <- ret + theme(axis.line.y = element_line(color = axis_col, linewidth = 0.15))
       }
     } else {
-      ret <- ret + theme(axis.line.x = element_line(color = axis_col, size = 0.15))
-      ret <- ret + theme(axis.line.y = element_line(color = axis_col, size = 0.15))
+      ret <- ret + theme(axis.line.x = element_line(color = axis_col, linewidth = 0.15))
+      ret <- ret + theme(axis.line.y = element_line(color = axis_col, linewidth = 0.15))
     }
   } else {
     ret <- ret + theme(axis.line = element_blank())
@@ -125,9 +125,9 @@ theme_gouv <- function(base_family = "Marianne", base_size = 12,
     ret <- ret + theme(axis.ticks.x = element_blank())
     ret <- ret + theme(axis.ticks.y = element_blank())
   } else {
-    ret <- ret + theme(axis.ticks = element_line(size = 0.15))
-    ret <- ret + theme(axis.ticks.x = element_line(size = 0.15))
-    ret <- ret + theme(axis.ticks.y = element_line(size = 0.15))
+    ret <- ret + theme(axis.ticks = element_line(linewidth = 0.15))
+    ret <- ret + theme(axis.ticks.x = element_line(linewidth = 0.15))
+    ret <- ret + theme(axis.ticks.y = element_line(linewidth = 0.15))
     ret <- ret + theme(axis.ticks.length = grid::unit(5, "pt"))
   }
 
