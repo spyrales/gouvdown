@@ -20,7 +20,7 @@ logos can be obtained with \code{\link[=list_logos]{list_logos()}}.}
 \item{file}{Path to a \code{png} file.}
 
 \item{x, y}{\code{x} and \code{y} positions of the logo relative to the border. Since
-these arguments are passed to \code{\link[grid:grid.raster]{grid::rasterGrob()}},
+these arguments are passed to \code{\link[grid:rasterGrob]{grid::rasterGrob()}},
 \link[grid:unit]{unit objects} are allowed.}
 
 \item{just}{The justification of the rectangle
@@ -32,7 +32,7 @@ these arguments are passed to \code{\link[grid:grid.raster]{grid::rasterGrob()}}
     and 1 means right alignment.
   }
 
-\item{...}{Other arguments passed to \code{\link[grid:grid.raster]{grid::rasterGrob()}}.}
+\item{...}{Other arguments passed to \code{\link[grid:rasterGrob]{grid::rasterGrob()}}.}
 }
 \value{
 An object of class "grob".
@@ -49,8 +49,9 @@ parameters are provided.
 library(grid)
 
 header <- gglogo("marianne", x = 0, y = 1)
-vp <- viewport(x = 0.22, y = 0.78, width = 0.2, height = 0.2, just = c("right",
-    "bottom"))
+vp <- viewport(x = 0.22, y = 0.78,
+               width = 0.2, height = 0.2,
+               just = c("right", "bottom"))
 pushViewport(vp)
 grid.draw(header)
 }

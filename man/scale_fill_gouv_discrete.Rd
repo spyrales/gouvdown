@@ -11,11 +11,7 @@ scale_fill_gouv_discrete(palette = "pal_gouv_fr", reverse = FALSE, ...)
 
 \item{reverse}{Boolean indicating whether the palette should be reversed.}
 
-\item{...}{
-  Arguments passed on to \code{\link[=scale_color_gouv_discrete]{scale_color_gouv_discrete}}
-  \describe{
-    \item{\code{}}{}
-  }}
+\item{...}{Additional arguments passed to \code{\link[grDevices:colorRampPalette]{grDevices::colorRampPalette()}}.}
 }
 \description{
 Discrete fill scale

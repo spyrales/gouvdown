@@ -21,11 +21,13 @@ export(spectral_sc_font_dep)
 export(theme_gouv)
 export(theme_gouv_map)
 export(theme_grey_gouv)
-importFrom(ggplot2,element_blank)
-importFrom(ggplot2,element_line)
-importFrom(ggplot2,element_rect)
-importFrom(ggplot2,element_text)
-importFrom(ggplot2,margin)
-importFrom(ggplot2,theme)
+importFrom(ggplot2,
+  element_blank,
+  element_line,
+  element_rect,
+  element_text,
+  margin,
+  theme
+)
 importFrom(glue,glue)
 importFrom(here,here)

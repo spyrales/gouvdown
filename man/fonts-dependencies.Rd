@@ -18,7 +18,7 @@ spectral_sc_font_dep(use_gouvdown_fonts = TRUE)
 }
 \value{
 An object that can be included in a list of dependencies passed to
-\link[htmltools:htmlDependencies]{attachDependencies}.
+\link[htmltools:attachDependencies]{attachDependencies}.
 }
 \description{
 These functions provide common HTML dependencies for re-use by other R
@@ -28,8 +28,10 @@ Markdown output formats or Shiny applications.
 library(htmltools)
 library(gouvdown)
 
-tag <- p("The quick brown fox jumps over the lazy dog",
-    style = "font-family: 'Marianne', Arial, sans-serif")
+tag <- p(
+  "The quick brown fox jumps over the lazy dog",
+  style = "font-family: 'Marianne', Arial, sans-serif"
+)
 
 tag <- attachDependencies(tag, marianne_font_dep())
 
