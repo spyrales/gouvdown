@@ -1,3 +1,8 @@
+# gouvdown 0.0.0.9002
+
+* Update 6 logos for regional prefecture (Réunion, CVdL, BFC, Bretagne, NA, AURA)
+* fix some depreciated args in ggthemes (#63)
+
 # gouvdown 0.0.0.9001
 
 * Update 4 logos for regional prefecture
