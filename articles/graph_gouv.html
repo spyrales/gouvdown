@@ -32,7 +32,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">gouvdown</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.0.0.9001</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.0.0.9002</span>
       </span>
     </div>
 
@@ -148,7 +148,7 @@ installées.</p>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/labs.html" class="external-link">labs</a></span><span class="op">(</span>title <span class="op">=</span> <span class="st">"Nombre de mariages par an"</span>,</span>
 <span>       caption <span class="op">=</span> <span class="st">"Source : Insee, fichiers d'état civil"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="../reference/theme_gouv.html">theme_gouv</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/histo-1.png" width="768"></p>
+<p><img src="graph_gouv_files/figure-html/histo-1.png" class="r-plt" alt="" width="768"></p>
 <p>De façon similaire, on peut réaliser un graphique en ligne sur des
 évolutions du nombre de mariages par type d’état matrimonial. On utilise
 ici <code><a href="../reference/scale_color_gouv_discrete.html">scale_color_gouv_discrete()</a></code> en précisant la palette à
@@ -172,7 +172,7 @@ utiliser pour avoir les bonnes couleurs.</p>
 <span>  <span class="fu"><a href="../reference/theme_gouv.html">theme_gouv</a></span><span class="op">(</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">plot_etamat_type</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/ligne-1.png" width="768"></p>
+<p><img src="graph_gouv_files/figure-html/ligne-1.png" class="r-plt" alt="" width="768"></p>
 <p>Pour un usage des graphiques hors publication (usage seul ou dans une
 présentation par exemple), on peut choisir d’y apposer la Marianne. La
 fonction <code><a href="../reference/add_plot_header.html">add_plot_header()</a></code> permet de le faire
@@ -180,7 +180,7 @@ simplement.</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">plot_etamat_type</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span></span>
 <span>  <span class="fu"><a href="../reference/add_plot_header.html">add_plot_header</a></span><span class="op">(</span><span class="fu"><a href="../reference/gglogo.html">gglogo</a></span><span class="op">(</span><span class="st">"marianne"</span><span class="op">)</span>, ratio <span class="op">=</span> <span class="fl">8</span><span class="op">)</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/ligne%20marianne-1.png" width="768"></p>
+<p><img src="graph_gouv_files/figure-html/ligne%20marianne-1.png" class="r-plt" alt="" width="768"></p>
 <p>Ainsi, décliner un graphique national sur son territoire pour un
 service régional de l’État devient très simple. Il suffit de filtrer les
 données en entrée, et de changer le logo.</p>
@@ -206,7 +206,7 @@ données en entrée, et de changer le logo.</p>
 <span></span>
 <span><span class="va">plot_etamat_type</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span></span>
 <span>  <span class="fu"><a href="../reference/add_plot_header.html">add_plot_header</a></span><span class="op">(</span><span class="fu"><a href="../reference/gglogo.html">gglogo</a></span><span class="op">(</span><span class="st">"prefecture_r52"</span><span class="op">)</span>, ratio <span class="op">=</span> <span class="fl">20</span><span class="op">)</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/unnamed-chunk-2-1.png" width="768"></p>
+<p><img src="graph_gouv_files/figure-html/unnamed-chunk-2-1.png" class="r-plt" alt="" width="768"></p>
 </div>
 <div class="section level2">
 <h2 id="cartes">Cartes<a class="anchor" aria-label="anchor" href="#cartes"></a>
@@ -234,7 +234,7 @@ données en entrée, et de changer le logo.</p>
 <span>       subtitle <span class="op">=</span> <span class="st">"Par département en 2018"</span>,</span>
 <span>       caption <span class="op">=</span> <span class="st">"Source : Insee, fichiers d'état civil"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="../reference/theme_gouv_map.html">theme_gouv_map</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/carte_simple-1.png" width="768"></p>
+<p><img src="graph_gouv_files/figure-html/carte_simple-1.png" class="r-plt" alt="" width="768"></p>
 <p>Il est bien sûr aussi possible de réaliser des cartes en
 facettes.</p>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
@@ -262,7 +262,7 @@ facettes.</p>
 <span>       subtitle <span class="op">=</span> <span class="st">"Évolution par département"</span>,</span>
 <span>       caption <span class="op">=</span> <span class="st">"Source : Insee, fichiers d'état civil"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="../reference/theme_gouv_map.html">theme_gouv_map</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<p><img src="graph_gouv_files/figure-html/carte_facet-1.png" width="960"></p>
+<p><img src="graph_gouv_files/figure-html/carte_facet-1.png" class="r-plt" alt="" width="960"></p>
 </div>
   </div>
 
@@ -281,7 +281,7 @@ facettes.</p>
 
 <div class="pkgdown">
   <p></p>
-<p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.1.3.9000.</p>
+<p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.9000.</p>
 </div>
 
       </footer>
