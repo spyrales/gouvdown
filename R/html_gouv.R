@@ -37,7 +37,7 @@ create_header_html_gouv <- function(logo = NULL,
 
 <div class=\"col-md-4\">
 <a>
-<img src=\"www/{logo_name}\" width=\"215px\">
+<img src=\"www/{logo_name}\" alt=\"Logo {logo}\" width=\"215px\">
 </a>
 </div>
 

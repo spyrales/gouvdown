@@ -3,6 +3,7 @@ title: "A Minimal Book Example"
 author: "Yihui Xie"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
+lang: fr
 documentclass: book
 bibliography: [book.bib, packages.bib]
 biblio-style: apalike

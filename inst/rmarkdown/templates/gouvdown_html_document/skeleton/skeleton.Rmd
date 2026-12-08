@@ -2,6 +2,7 @@
 title: "a title"
 author: "Your Name"
 date: "The date"
+lang: fr
 output: 
   gouvdown::html_gouv:
     toc: TRUE

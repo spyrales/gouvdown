@@ -6,7 +6,7 @@ gouvdown_book_skeleton <- function(path, ...) {
     stop("please select either a logo name or a logo file")
   }
   if (logo_name !="" & !(logo_name %in% list_logos())){
-    stop(sprintf("%s is not a logo included in {gouvdown}.\nPlease select a logo name in the following list : %s",logo_name, paste(list_logos(),collapse = ", ")))
+    stop(sprintf("%s is not a logo included in {gouvdown}.\nPlease select a logo name in the following list : %s", logo_name, paste(list_logos(),collapse = ", ")))
   }
   # ensure directory exists
   dir.create(path, recursive = TRUE, showWarnings = FALSE)
@@ -30,7 +30,7 @@ gouvdown_book_skeleton <- function(path, ...) {
     }
     file.copy(logo_file, target_logo)
     file_name <- basename(logo_file)
-    content <- sprintf('        <li><a href="./"><img src="www/%s" width = "130"></a></li>', file_name)
+    content <- sprintf('        <li><a href="./"><img src="www/%s" alt="logo %s" width = "130"></a></li>', file_name, logo_name)
     f <- file.path(path, "_output.yml")
     x <- xfun::read_utf8(f)
     output <- c(x[1:5], content, x[7:length(x)])

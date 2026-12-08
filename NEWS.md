@@ -1,3 +1,7 @@
+# gouvdown 0.0.0.9003
+* HTML outputs : add alt text to header logo (#66)
+* HTML outputs : add lang metadata in YAML header 
+
 # gouvdown 0.0.0.9002
 
 * Update 6 logos for regional prefecture (Réunion, CVdL, BFC, Bretagne, NA, AURA)
